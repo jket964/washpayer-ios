@@ -1,0 +1,32 @@
+name: WashpayerLoop
+options:
+  bundleIdPrefix: com.zdnb
+  deploymentTarget:
+    iOS: "14.0"
+  developmentLanguage: zh_CN
+targets:
+  WashpayerLoop:
+    type: application
+    platform: iOS
+    deploymentTarget: "14.0"
+    sources:
+      - path: WashpayerLoop
+        excludes:
+          - Info.plist
+    info:
+      path: WashpayerLoop/Info.plist
+      properties:
+        CFBundleDisplayName: 零元循环充电
+        CFBundleShortVersionString: "1.2"
+        CFBundleVersion: "1"
+        UILaunchScreen: {}
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.zdnb.washpayerloop
+        PRODUCT_NAME: WashpayerLoop
+        MARKETING_VERSION: "1.2"
+        CURRENT_PROJECT_VERSION: "1"
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: ""
+        TARGETED_DEVICE_FAMILY: "1"
+        INFOPLIST_FILE: WashpayerLoop/Info.plist
